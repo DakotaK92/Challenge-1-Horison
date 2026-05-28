@@ -1,19 +1,46 @@
-# Horiseon
+# Horiseon Social Solution Services
 
-When given the task with making a website you need a HTML and CSS.
+A static marketing website for Horiseon, a digital marketing agency offering SEO, online reputation management, and social media marketing services.
 
-Started with making two files with the copied HTML and CSS into a new folder called "Challenge-1". 
+## Live Site
 
-"Saved As" the files to "Challenge-1" folder on the Desktop, and also made a folder with all images into a folder.
+[https://dakotak92.github.io/Challenge-1-Horison/](https://dakotak92.github.io/Challenge-1-Horison/)
 
-Copied the Module-1-Challenge Repository into the Visual Studio Code and configed my user.name and user.email.
+## Screenshot
 
-Inside the HTML, I changed the link to my CSS file in my folder. And pushed/commited everything to Github.
+![Horiseon Screenshot](./images/Horiseon%20Screenshot.png)
 
-Also inside HTML, I updated the photos to all images in my folder, including the one inside the CSS. And pushed/commited everything to Github.
+## Features
 
-# Deployed at: 
-[https://dakotak92.github.io/Challenge-1/](https://dakotak92.github.io/Challenge-1-Horison/)
+- **Search Engine Optimization** — Increase visibility and reach the right customers through SEO strategies.
+- **Online Reputation Management** — Control what potential customers see when searching for your business.
+- **Social Media Marketing** — Leverage social platforms to grow brand reach and lead generation.
 
-# Website:
-![Horiseon Screenshot](https://github.com/DakotaK92/Challenge-1/assets/46942706/d1f9c78a-a482-44cb-b306-10097fe8f755)
+### Benefits sidebar
+
+- Lead Generation
+- Brand Awareness
+- Cost Management
+
+## Tech Stack
+
+- HTML5
+- CSS3
+
+## Project Structure
+
+```
+Challenge-1-Horison/
+├── index.html        # Main page
+├── css/
+│   └── style.css     # Stylesheet
+└── images/           # Site images and icons
+```
+
+## Getting Started
+
+No build steps required. Open `index.html` directly in a browser, or serve with any static file server:
+
+```bash
+npx serve .
+```
